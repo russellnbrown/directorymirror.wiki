@@ -1,5 +1,4 @@
-# Directory Mirror
-
+## Overview
 
 
 ![MainWindow](https://github.com/russellnbrown/directorymirror/blob/master/Screenshots/mainwindow.png)
