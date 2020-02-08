@@ -15,3 +15,12 @@ It will copy new/missing files to the mirror, but has a number of options to cho
 * File fits a filter setting.
 
 ![FilterWindow](https://github.com/russellnbrown/directorymirror/blob/master/Screenshots/filterwindow.png)
+
+* File in an include list ( if list is set ).
+* File not in an exclude list.
+* Directory not in an exclude list.
+
+There is a 'Dry Run' setting to see which files would be copied.
+
+
+
